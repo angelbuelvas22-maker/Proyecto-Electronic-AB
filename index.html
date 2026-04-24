@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Electronic-A.B | Contacto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Registro de Petición</h2>
+        <form id="contactForm">
+            <input type="text" id="nombre" name="nombre" placeholder="Nombres y Apellidos" required>
+            <input type="email" id="correo" name="correo" placeholder="Correo Electrónico" required>
+            <input type="text" id="telefono" name="telefono" placeholder="Número de Teléfono" required>
+            <textarea id="peticion" name="peticion" placeholder="Escriba su petición aquí..." required></textarea>
+            <input type="date" id="fecha" name="fecha" required>
+            
+            <button type="submit" id="btnEnviar">Enviar Registro</button>
+        </form>
+        <div id="mensaje"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
